@@ -1,486 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <title>Evgeny A. Stepanov</title>
-  <style>
-    img {
-      max-width: 100%;
-      max-height: 100%;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evgeny A. Stepanov</title>
+<meta name="description" content="Research scientist and technical lead in natural language processing and conversational AI: publications, patents, software and projects.">
+<link rel="canonical" href="https://esrel.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Evgeny A. Stepanov, PhD">
+<meta property="og:description" content="Research scientist and technical lead in natural language processing and conversational AI: publications, patents, software and projects.">
+<meta property="og:url" content="https://esrel.github.io/">
+<meta property="og:image" content="https://esrel.github.io/img/photo.jpg">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#66645e;--line:#e3e0d8;--accent:#1f5f8b;--award:#8a5a00;--award-bg:#fbefd5}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#e8e6e0;--muted:#a19e95;--line:#2f2e2b;--accent:#85bde6;--award:#f0c674;--award-bg:#3a2e14}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{display:flex;flex-wrap:wrap;gap:1.75rem;align-items:center;padding-top:3.5rem;padding-bottom:2rem}
+header>div:not(.links){flex:1;min-width:0}
+header img{width:128px;height:128px;border-radius:50%;object-fit:cover;flex:none}
+h1{margin:0;font:600 2.1rem/1.2 Charter,"Iowan Old Style",Georgia,serif}
+header p{margin:.25rem 0;color:var(--muted)}
+header .links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;flex-basis:100%;font-size:.9rem;margin-top:-.75rem}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+nav .wrap{display:flex;font-size:.875rem;gap:.9rem;padding-top:.75rem;padding-bottom:.75rem;overflow-x:auto}
+nav a{color:var(--fg);white-space:nowrap}
+nav span{color:var(--muted);font-size:.85em}
+main>section{padding-top:2.5rem;scroll-margin-top:3rem}
+h2{margin:0 0 1rem;font:600 1.45rem Charter,"Iowan Old Style",Georgia,serif}
+ol,ul{list-style:none;margin:0;padding:0}
+li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+li p{margin:0}
+.title{font-weight:600}
+.authors,.venue{color:var(--muted);font-size:.92rem}
+.me{color:var(--fg);font-weight:600}
+.when{float:right;font-weight:400;color:var(--muted);font-size:.92rem}
+.award,.tag{display:inline-block;font-size:.75rem;font-weight:600;border-radius:4px;padding:0 .4rem;vertical-align:.1em;white-space:nowrap}
+.award{color:var(--award);background:var(--award-bg)}
+.tag{border:1px solid var(--line);color:var(--muted)}
+input{width:100%;padding:.6rem .8rem;font:inherit;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:8px}
+.year{display:grid;grid-template-columns:4rem 1fr;gap:0 1rem;scroll-margin-top:3.5rem}
+.year h3{margin:0;padding-top:.8rem;font-size:1rem;color:var(--muted);align-self:start;position:sticky;top:3rem}
+#none{color:var(--muted)}
+[hidden]{display:none!important}
+footer{color:var(--muted);font-size:.85rem;padding-top:3rem;padding-bottom:3rem}
+@media (max-width:34rem){
+ header{flex-direction:column;flex-wrap:nowrap;text-align:center;padding-top:2rem}
+ header>div:not(.links){flex:none}
+ header .links{justify-content:center;flex-basis:auto}
+ .year{display:block}
+ .year h3{position:static;padding-top:1.5rem}
+ .when{float:none;display:block}
+}
+@media print{nav,input{display:none}}
+#about h3,#teaching h3,#service h3{font-size:1rem;margin:1.5rem 0 .25rem}
+.plain{list-style:disc;padding-left:1.2rem}
+.plain li{border:0;padding:.15rem 0}
+</style>
 </head>
 <body>
-
-<table>
-  <tr>
-    <td>
-      <!--
-      <a href="http://www.vui.com/" target="_blank"><img width="50px" src="img/VUI_logo.png" alt="VUI"></a>
-      <a href="http://www.unitn.it/" target="_blank"><img width="50px" src="img/UNITN_logo.png" alt="UNITN"></a>
-      <a href="http://www.metu.edu.tr/" target="_blank"><img width="50px" src="img/METU_logo.svg" alt="METU"></a>
-      -->
-      <!-- <img width="150px" src="img/sisl.jpg" alt="Signals and Interactive Systems Lab"> -->
-    </td>
-    <td style="font-size:30px"><b>Evgeny A. Stepanov</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img width="150px" src="img/photo.jpg" alt="Picture of me">
-    </td>
-    <td>
-      <table>
-        <tr><td style="font-size:20px"><i>Research Scientist</i></td></tr>
-        <!--
-        <tr><td><a href="http://www.vui.com/" target="_blank">VUI Inc.</a></td></tr>
-        <tr><td><a href="http://www.disi.unitn.it/" target="_blank">Department of Information Engineering and Computer Science</a></td></tr>
-        <tr><td><a href="http://www.unitn.it/" target="_blank">University of Trento</a></td></tr>
-        -->
-        <tr><td><hr></td></tr>
-        <tr>
-          <td>
-            <table>
-              <tr><td><b>office</b>:</td><td>Trento, Italy</td></tr>
-              <tr><td><b>email</b>:</td><td> <a href="mailto:stepanov.evgeny.a@gmail.com">stepanov.evgeny.a@gmail.com</a></td></tr>
-              <!--
-              <tr><td><b>office</b>:</td><td>via Sommarive, 5, Room 215, 38123 Povo di Trento, Italy</td></tr>
-              <tr><td><b>phone</b>:</td><td> +39-0461-285238</td></tr>
-              <tr><td><b>email</b>:</td><td> <a href="mailto:evgeny.stepanov@unitn.it">evgeny.stepanov@unitn.it<a></td></tr>
-              -->
-            </table>
-          <td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-
-<hr>
-<h3>Public Profiles</h3>
-<ul>
-  <li><a href="https://scholar.google.com/citations?user=VFViXkgAAAAJ&hl=en" target="_blank">Google Scholar</a></li>
-  <li><a href="https://www.linkedin.com/in/evgeny-stepanov-05b3219" target="_blank">LinkedIn</a></li>
+<header class="wrap">
+  <img src="img/photo.jpg" alt="Evgeny A. Stepanov">
+  <div>
+    <h1>Evgeny A. Stepanov, PhD</h1>
+    <p>Research Scientist and Technical Lead in Natural Language Processing and Conversational AI</p>
+    <p>Trento, Italy</p>
+  </div>
+  <div class="links">
+    <a href="mailto:stepanov.evgeny.a@gmail.com">Email</a>
+    <a href="https://scholar.google.com/citations?user=VFViXkgAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-5917-9688">ORCID</a>
+    <a href="https://dblp.org/pid/59/8758.html">DBLP</a>
+    <a href="https://aclanthology.org/people/evgeny-stepanov/">ACL Anthology</a>
+    <a href="https://github.com/esrel">GitHub</a>
+    <a href="https://www.linkedin.com/in/evgeny-stepanov-05b3219">LinkedIn</a>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#publications">Publications <span>47</span></a>
+  <a href="#patents">Patents <span>4</span></a>
+  <a href="#software">Software</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#service">Service</a>
+</div></nav>
+<main class="wrap">
+<section id="about">
+  <h2>About</h2>
+  <p>I build language understanding systems from zero, as a hands-on researcher and as a team lead, from problem definition and data creation to design and evaluation. My work spans conversational agents, summarization, analytics, search query understanding, discourse parsing, and ingredient parsing and linking. I have built and led research and engineering teams, and collaborated with academic and industrial partners on EU research projects from grant proposal to delivery.</p>
+  <h3>Selected achievements</h3>
+  <ul class="plain">
+<li>Co-built the VUI research team and the natural language understanding platform behind its applications</li>
+<li>Ranked 2nd (2015) and 3rd (2016) in the CoNLL shared tasks on shallow discourse parsing</li>
+<li>Co-inventor on four US patents; author of 47 publications</li>
+<li>Excellent Paper Award, IEEE Healthcom 2018</li>
 </ul>
-
-<hr>
-<h3>Research Interests</h3>
+  <p><strong>PhD in Information and Communication Technologies, University of Trento, 2014</strong><br>Thesis: <a href="https://opac.bncf.firenze.sbn.it/bncf-prod/resource?uri=TD15025223"><cite>Cross-Domain and Cross-Language Porting of Shallow Parsing</cite></a></p>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <ul><li><p class="title">Distinguished Research Scientist<span class="when">2023–2026</span></p><p class="authors">WISEcode, Inc., Remote</p><p class="venue">Designed and developed an engine that parses noisy ingredient lists and links them to a knowledge base, combining grammars, rules and machine-learned models. Built evaluation sets and advised the team on NLP, ML, information retrieval and evaluation.</p></li><li><p class="title">Principal Research Scientist and Manager<span class="when">2023</span></p><p class="authors">VUI, Inc., Trento</p><p class="venue">Led researchers, data scientists and engineers delivering production machine learning for search, recommendation, personalization and query understanding.</p></li><li><p class="title">Lead Research Scientist and Manager; Senior Research Scientist<span class="when">2018–2023</span></p><p class="authors">VUI, Inc., Trento</p><p class="venue">One of the company's first hires, joining as a consultant in January 2018. Co-built the team and led it as its only senior research scientist, developing the natural language understanding and dialog management platform and applications on it. Work included graph-based NLU with decision fusion, grammar-based training data generation, conversation log analytics, and semi-supervised, active and continuous learning.</p></li><li><p class="title">Post-doctoral Researcher<span class="when">2014–2018</span></p><p class="authors">Signals and Interactive Systems Lab, University of Trento</p><p class="venue">Speech and text analytics, discourse parsing, summarization of conversations and news, irony detection and response generation for dialog systems; EU project management, student supervision and laboratory teaching.</p></li></ul>
+</section>
+<section id="projects">
+  <h2>EU Research Projects</h2>
+  <ul><li><p class="title"><a href="https://cordis.europa.eu/project/id/610916">SENSEI</a><span class="when">EU FP7-ICT 610916, 2013–2016</span></p><p class="authors">Making Sense of Human-Human Conversation Data</p><p><em>Key research staff; deliverable co-editor</em></p><p class="venue">Research across six work packages. Co-edited three deliverables on multilingual parsing adaptation and discourse analysis, and contributed to dissemination and exploitation of project results.</p></li><li><p class="title"><a href="https://cordis.europa.eu/project/id/296170">PortDial</a><span class="when">EU FP7-ICT 296170, 2012–2014</span></p><p class="authors">Language Resources for Portable Multilingual Spoken Dialogue Systems</p><p><em>Senior PhD researcher; co-editor of the final language porting deliverable</em></p><p class="venue">Managed the university's project activities across work packages and presented cross-language porting with the principal investigator at the final EU review. Ported spoken language understanding across languages, including crowdsourced annotation transfer.</p></li><li><p class="title"><a href="https://cordis.europa.eu/project/id/033549">LUNA</a><span class="when">EU FP6-IST 033549, 2006–2009</span></p><p class="authors">Spoken Language Understanding In Multilingual Communication Systems</p><p><em>Researcher</em></p><p class="venue">Designed and ran the dialog system evaluation, and developed call-routing classification.</p></li></ul>
+</section>
+<section id="industry">
+  <h2>Industry Projects</h2>
+  <ul><li><p class="title">Telecom Italia<span class="when">2009–2010</span></p><p class="authors">Ontology and classifiers for sorting customer survey comments into actionable categories.</p></li><li><p class="title">Startup collaboration<span class="when">2016</span></p><p class="authors">Designed and built a semantic analysis engine for social media text, covering sentiment polarity, topic modeling and entity extraction.</p></li><li><p class="title">Other industry collaborations<span class="when">2013–2018</span></p><p class="authors">Language technology projects and proofs of concept at the University of Trento for companies in energy, media monitoring and air travel, covering call center dialog analysis, speech recognition vocabulary, news classification and summarization, and customer feedback analytics.</p></li></ul>
+</section>
+<section id="publications">
+  <h2>Publications</h2>
+  <input type="search" id="q" placeholder="Filter by title, author, venue or year" aria-label="Filter publications" hidden>
+  <p id="none" hidden>No publications match.</p>
+<section class="year" id="y2024"><h3>2024</h3><ol><li><p class="title"><a href="https://aclanthology.org/2024.clicit-1.35/">Scalable Query Understanding for E-commerce: An Ensemble Architecture with Graph-based Optimization</a></p><p class="authors">Giuseppe Di Fabbrizio, <span class="me">Evgeny A. Stepanov</span>, Ludovico Frizziero, and Filippo Tessaro</p><p class="venue"><cite>Tenth Italian Conference on Computational Linguistics (CLiC-it)</cite>, pp. 289-296, Pisa, Italy, December 2024. CEUR-WS</p></li><li><p class="title"><a href="https://ceur-ws.org/Vol-3843/paper_11.pdf">Extreme Multi-label Query Classification for E-commerce</a></p><p class="authors">Giuseppe Di Fabbrizio, <span class="me">Evgeny A. Stepanov</span>, and Filippo Tessaro</p><p class="venue"><cite>SIGIR Workshop on eCommerce (eCom)</cite>, Washington, DC, USA, July 2024. CEUR-WS</p></li></ol></section>
+<section class="year" id="y2019"><h3>2019</h3><ol><li><p class="title"><a href="https://doi.org/10.1016/j.csl.2018.12.001">Automatic Classification of Speech Overlaps: Feature Representation and Algorithms</a></p><p class="authors">Shammur Absar Chowdhury, <span class="me">Evgeny A. Stepanov</span>, Morena Danieli, and Giuseppe Riccardi</p><p class="venue"><cite>Computer Speech &amp; Language</cite>, 55, pp. 145-167, 2019. Elsevier</p></li><li><p class="title"><a href="https://doi.org/10.21437/Interspeech.2019-2537">Active Annotation: Bootstrapping Annotation Lexicon and Guidelines for Supervised NLU Learning</a></p><p class="authors">Federico Marinelli, Alessandra Cervone, Giuliano Tortoreto, <span class="me">Evgeny A. Stepanov</span>, Giuseppe Di Fabbrizio, and Giuseppe Riccardi</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 574-578, Graz, Austria, September 2019. ISCA</p></li><li><p class="title"><a href="https://aclanthology.org/W19-3211/">Affective Behaviour Analysis of On-line User Interactions: Are On-line Support Groups More Therapeutic than Twitter?</a></p><p class="authors">Giuliano Tortoreto, <span class="me">Evgeny A. Stepanov</span>, Alessandra Cervone, Mateusz Dubiel, and Giuseppe Riccardi</p><p class="venue"><cite>Fourth Social Media Mining for Health Applications (SMM4H) Workshop &amp; Shared Task (ACL'19 Workshop)</cite>, pp. 79-88, Florence, Italy, August 2019. ACL</p></li></ol></section>
+<section class="year" id="y2018"><h3>2018</h3><ol><li><p class="title"><a href="https://link.springer.com/article/10.1007/s10579-017-9396-5">Cross-Language Transfer of Semantic Annotation via Targeted Crowdsourcing: Task Design and Evaluation</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Shammur Absar Chowdhury, Ali Orkan Bayer, Arindam Ghosh, Ioannis Klasinas, Marcos Calvo, Emilio Sanchis, and Giuseppe Riccardi</p><p class="venue"><cite>Language Resources and Evaluation</cite>, 52 (1), pp. 341-364, 2018. Springer</p></li><li><p class="title"><a href="papers/2018_EMBC_Torres_etal.pdf">Enhanced Error Decoding from Error-Related Potentials using Convolutional Neural Networks</a></p><p class="authors">Juan Manuel Mayor Torres, Tessa Clarkson, <span class="me">Evgeny A. Stepanov</span>, Christian C. Luhmann, Matthew D. Lerner, and Giuseppe Riccardi</p><p class="venue"><cite>40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</cite>, Honolulu, HI, USA, July 2018. IEEE</p></li><li><p class="title"><a href="papers/2018_COLING_Mezza_etal.pdf">ISO-Standard Domain-Independent Dialogue Act Tagging for Conversational Agents</a></p><p class="authors">Stefano Mezza, Alessandra Cervone, Giuliano Tortoreto, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>The 27th International Conference on Computational Linguistics (COLING)</cite>, pp. 3539-3551, Santa Fe, New Mexico, USA, August 2018. ACL</p></li><li><p class="title"><a href="papers/2018_IS_Cervone_etal.pdf">Coherence Models for Dialogue</a></p><p class="authors">Alessandra Cervone, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 1011-1015, Hyderabad, India, September 2018. ISCA</p></li><li><p class="title"><a href="papers/2018_HealthCom_Ghosh_etal.pdf">HEAL: A Health Analytics Intelligent Agent Platform for the Acquisition and Analysis of Physiological Signals</a></p><p class="authors">Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, Juan Manuel Mayor Torres, Morena Danieli, and Giuseppe Riccardi</p><p class="venue"><cite>IEEE 20th International Conference on e-Health Networking, Applications and Services (Healthcom)</cite>, Ostrava, Czech Republic, September 2018. IEEE</p></li><li><p class="title"><a href="papers/2018_HealthCom_Stepanov_etal.pdf">Depression Severity Estimation from Multiple Modalities</a> <span class="award">Excellent Paper Award</span></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Stephane Lathuiliere, Shammur Absar Chowdhury, Arindam Ghosh, Radu-Laurentiu Vieriu, Nicu Sebe, and Giuseppe Riccardi</p><p class="venue"><cite>IEEE 20th International Conference on e-Health Networking, Applications and Services (Healthcom)</cite>, Ostrava, Czech Republic, September 2018. IEEE</p></li><li><p class="title"><a href="papers/2018_CLiC-it_Gobbi_etal.pdf">Concept Tagging for Natural Language Understanding: Two Decadelong Algorithm Development</a></p><p class="authors">Jacopo Gobbi, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Fifth Italian Conference on Computational Linguistics (CLiC-it)</cite>, Turin, Italy, December 2018. AILC</p></li><li><p class="title"><a href="papers/2018_CLiC-it_Cervone_etal.pdf">Automatically Predicting User Ratings for Conversational Systems</a></p><p class="authors">Alessandra Cervone, Enrico Gambi, Giuliano Tortoreto, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Fifth Italian Conference on Computational Linguistics (CLiC-it)</cite>, Turin, Italy, December 2018. AILC</p></li></ol></section>
+<section class="year" id="y2017"><h3>2017</h3><ol><li><p class="title"><a href="papers/2017_CLiC-it_Cervone_etal.pdf">Irony Detection: from the Twittersphere to the News Space</a></p><p class="authors">Alessandra Cervone, <span class="me">Evgeny A. Stepanov</span>, Fabio Celli, and Giuseppe Riccardi</p><p class="venue"><cite>Italian Conference on Computational Linguistics (CLiC-it)</cite>, pp. 89-94, Rome, Italy, December 2017. AILC</p></li><li><p class="title"><a href="papers/2017_CogInfoCom_Ghosh_etal.pdf">Are You Stressed? Detecting High Stress from User Diaries</a></p><p class="authors">Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, Morena Danieli, and Giuseppe Riccardi</p><p class="venue"><cite>8th International Conference on Cognitive Infocommunications (CogInfoCom)</cite>, pp. 265-270, Debrecen, Hungary, September 2017. IEEE</p></li><li><p class="title"><a href="papers/2017_SCNLP_Chowdhury_etal.pdf">Functions of Silences towards Information Flow in Spoken Conversation</a></p><p class="authors">Shammur Absar Chowdhury, <span class="me">Evgeny A. Stepanov</span>, Morena Danieli, and Giuseppe Riccardi</p><p class="venue"><cite>Workshop on Speech-Centric Natural Language Processing (EMNLP'17 Workshop)</cite>, pp. 1-9, Copenhagen, Denmark, September 2017. ACL</p></li><li><p class="title"><a href="papers/2017_NewSum_Singla_etal.pdf">Automatic Community Creation for Abstractive Spoken Conversations Summarization</a></p><p class="authors">Karan Singla, <span class="me">Evgeny A. Stepanov</span>, Ali Orkan Bayer, Giuseppe Carenini, and Giuseppe Riccardi</p><p class="venue"><cite>Workshop on New Frontiers in Summarization (EMNLP'17 Workshop)</cite>, pp. 43-47, Copenhagen, Denmark, September 2017. ACL</p></li><li><p class="title"><a href="papers/2017_ACER_Torres_Stepanov.pdf">Enhanced Face/Audio Emotion Recognition: Video and Instance Level Classification using ConvNets and Restricted Boltzmann Machines</a></p><p class="authors">Juan Manuel Mayor Torres and <span class="me">Evgeny A. Stepanov</span></p><p class="venue"><cite>1st International Workshop on Affective Computing and Emotion Recognition (ACER) (IEEE/WIC/ACM WI'17 Workshop)</cite>, pp. 939-946, Leipzig, Germany, August 2017. ACM</p></li><li><p class="title"><a href="papers/2017_IS_Bayer_etal.pdf">Towards End-to-End Spoken Dialogue Systems with Turn Embeddings</a></p><p class="authors">Ali Orkan Bayer, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 2516-2520, Stockholm, Sweden, August 2017. ISCA</p></li><li><p class="title"><a href="posters/2017_ECP_Tortoreto_etal_poster.pdf">Affective Behaviour Analysis of User Interactions in Support Web Group</a> <span class="tag">Poster</span></p><p class="authors">Giuliano Tortoreto, Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, Morena Danieli, and Giuseppe Riccardi</p><p class="venue"><cite>European Congress of Psychology</cite>, Amsterdam, Netherlands, July 2017</p></li></ol></section>
+<section class="year" id="y2016"><h3>2016</h3><ol><li><p class="title"><a href="papers/2016_PEOPLES_Alam_etal.pdf">The Social Mood of News: Self-reported Annotations to Design Automatic Mood Detection Systems</a></p><p class="authors">Firoj Alam, Fabio Celli, <span class="me">Evgeny A. Stepanov</span>, Arindam Ghosh, and Giuseppe Riccardi</p><p class="venue"><cite>Computational Modeling of People's Opinions, Personality, and Emotions in Social Media (PEOPLES) (COLING'16 Workshop)</cite>, pp. 143-152, Osaka, Japan, December 2016. ACL</p></li><li><p class="title"><a href="papers/2016_PEOPLES_Celli_etal.pdf">Predicting Brexit: Classifying Agreement is Better than Sentiment and Pollsters</a></p><p class="authors">Fabio Celli, <span class="me">Evgeny A. Stepanov</span>, Massimo Poesio, and Giuseppe Riccardi</p><p class="venue"><cite>Computational Modeling of People's Opinions, Personality, and Emotions in Social Media (PEOPLES) (COLING'16 Workshop)</cite>, pp. 110-118, Osaka, Japan, December 2016. ACL</p></li><li><p class="title"><a href="papers/2016_IS_Chowdhury_etal.pdf">Predicting User Satisfaction from Turn-Taking in Spoken Conversations</a></p><p class="authors">Shammur Absar Chowdhury, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 2910-2914, San Francisco, CA, USA, September 2016. ISCA</p></li><li><p class="title"><a href="papers/2016_EUSIPCO_Torres_etal.pdf">HEAL-T: An Efficient PPG-based Heart-Rate and IBI Estimation Method During Physical Exercise</a></p><p class="authors">Juan Manuel Mayor Torres, Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>European Signal Processing Conference (EUSIPCO)</cite>, pp. 1438-1442, Budapest, Hungary, August - September 2016. IEEE</p></li><li><p class="title"><a href="papers/2016_CoNLL-ST_Schenk_etal.pdf">Do We Really Need All Those Rich Linguistic Features? A Neural Network-Based Approach to Implicit Sense Labeling</a></p><p class="authors">Niko Schenk, Christian Chiarcos, Kathrin Donandt, Samuel Ronnqvist, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</cite>, pp. 41-49, Berlin, Germany, August 2016. ACL</p></li><li><p class="title"><a href="papers/2016_CoNLL-ST_Stepanov_Riccardi.pdf">UniTN End-to-End Discourse Parser for CoNLL 2016 Shared Task</a> <span class="award">Ranked 3rd</span></p><p class="authors"><span class="me">Evgeny A. Stepanov</span> and Giuseppe Riccardi</p><p class="venue"><cite>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</cite>, pp. 85-91, Berlin, Germany, August 2016. ACL</p></li><li><p class="title"><a href="papers/2016_NLPmJ_Celli_etal.pdf">Tell Me Who You Are, I'll Tell whether You Agree or Disagree: Prediction of Agreement/Disagreement in News Blogs</a></p><p class="authors">Fabio Celli, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Natural Language Processing meets Journalism (IJCAI'16 Workshop)</cite>, pp. 12-15, New York, USA, July 2016</p></li><li><p class="title"><a href="papers/2016_LREC_Danieli_etal.pdf">Summarizing Behaviours: An Experiment on the Annotation of Call-Centre Conversations</a></p><p class="authors">Morena Danieli, Balamurali A R, <span class="me">Evgeny A. Stepanov</span>, Benoit Favre, Frédéric Béchet, and Giuseppe Riccardi</p><p class="venue"><cite>Language Resources and Evaluation Conference (LREC)</cite>, pp. 4430-4433, Portorož, Slovenia, May 2016. ELRA</p></li><li><p class="title"><a href="papers/2016_LREC_Chowdhury_etal.pdf">Transfer of Corpus-Specific Dialogue Act Annotation to ISO Standard: Is It Worth It?</a></p><p class="authors">Shammur Absar Chowdhury, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Language Resources and Evaluation Conference (LREC)</cite>, pp. 132-135, Portorož, Slovenia, May 2016. ELRA</p></li><li><p class="title"><a href="posters/2016_CAOS_Torres_etal_poster.pdf">EEG Semantic Decoding using Deep Neural Networks</a> <span class="tag">Poster</span></p><p class="authors">Juan Manuel Mayor Torres, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Rovereto Workshop on Concepts, Actions, and Objects (CAOS)</cite>, Rovereto, Italy, May 2016</p></li><li><p class="title"><a href="papers/2016_ICASSP_Riccardi_etal.pdf">Discourse Connective Detection in Spoken Conversations</a></p><p class="authors">Giuseppe Riccardi, <span class="me">Evgeny A. Stepanov</span>, and Shammur Absar Chowdhury</p><p class="venue"><cite>IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)</cite>, pp. 6095-6099, Shanghai, China, March 2016. IEEE</p></li></ol></section>
+<section class="year" id="y2015"><h3>2015</h3><ol><li><p class="title"><a href="papers/2015_ASRU-Demo_Stepanov_etal.pdf">Automatic Summarization of Call-Center Conversations</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Benoit Favre, Firoj Alam, Shammur Absar Chowdhury, Karan Singla, Jérémy Trione, Frédéric Béchet, and Giuseppe Riccardi</p><p class="venue"><cite>IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU) - Demo Papers</cite>, Scottsdale, Arizona, USA, December 2015. IEEE</p></li><li><p class="title"><a href="papers/2015_CLiC-it_Stepanov_Riccardi.pdf">Sentiment Polarity Classification with Low-level Discourse-based Features</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span> and Giuseppe Riccardi</p><p class="venue"><cite>Italian Conference on Computational Linguistics (CLiC-it)</cite>, pp. 269-273, Trento, Italy, December 2015. AILC</p></li><li><p class="title"><a href="papers/2015_IS_Chowdhury_etal.pdf">Selection and Aggregation Techniques for Crowdsourced Semantic Annotation Task</a></p><p class="authors">Shammur Absar Chowdhury, Marcos Calvo, Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, Ali Orkan Bayer, Giuseppe Riccardi, Fernando García, and Emilio Sanchis</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 2779-2783, Dresden, Germany, September 2015. ISCA</p></li><li><p class="title"><a href="papers/2015_SIGDIAL_Favre_etal.pdf">Call Centre Conversation Summarization: A Pilot Task at MultiLing 2015</a></p><p class="authors">Benoit Favre, <span class="me">Evgeny A. Stepanov</span>, Jérémy Trione, Frédéric Béchet, and Giuseppe Riccardi</p><p class="venue"><cite>Annual SIGdial Meeting on Discourse and Dialogue (SIGDIAL)</cite>, pp. 232-236, Prague, Czech Republic, September 2015. ACL</p></li><li><p class="title"><a href="papers/2015_CoNLL-ST_Stepanov_etal.pdf">The UniTN Discourse Parser in CoNLL 2015 Shared Task: Token-level Sequence Labeling with Argument-specific Models</a> <span class="award">Ranked 2nd</span></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Giuseppe Riccardi, and Ali Orkan Bayer</p><p class="venue"><cite>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</cite>, pp. 25-31, Beijing, China, July 2015. ACL</p></li></ol></section>
+<section class="year" id="y2014"><h3>2014</h3><ol><li><p class="title"><a href="papers/2014_IS_Chowdhury_etal.pdf">Cross-Language Transfer of Semantic Annotation via Targeted Crowdsourcing</a></p><p class="authors">Shammur Absar Chowdhury, Arindam Ghosh, <span class="me">Evgeny A. Stepanov</span>, Ali Orkan Bayer, Giuseppe Riccardi, and Ioannis Klasinas</p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 2108-2112, Singapore, September 2014. ISCA</p></li><li><p class="title"><a href="papers/2014_LREC_Stepanov_etal.pdf">The Development of the Multilingual LUNA Corpus for Spoken Language System Porting</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Giuseppe Riccardi, and Ali Orkan Bayer</p><p class="venue"><cite>Language Resources and Evaluation Conference (LREC)</cite>, pp. 2675-2678, Reykjavik, Iceland, May 2014. ELRA</p></li><li><p class="title"><a href="papers/2014_EACL-Louhi_Stepanov_Riccardi.pdf">Towards Cross-Domain PDTB-Style Discourse Parsing</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span> and Giuseppe Riccardi</p><p class="venue"><cite>International Workshop on Health Text Mining and Information Analysis (Louhi) (EACL'14 Workshop)</cite>, pp. 30-37, Gothenburg, Sweden, April 2014. ACL</p></li></ol></section>
+<section class="year" id="y2013"><h3>2013</h3><ol><li><p class="title"><a href="papers/2013_ASRU_Stepanov_etal.pdf">Language Style and Domain Adaptation for Cross-Language SLU Porting</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span>, Ilya Kashkarev, Ali Orkan Bayer, Giuseppe Riccardi, and Arindam Ghosh</p><p class="venue"><cite>IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)</cite>, pp. 144-149, Olomouc, Czech Republic, December 2013. IEEE</p></li><li><p class="title"><a href="papers/2013_IWPT_Stepanov_Riccardi.pdf">Comparative Evaluation of Argument Extraction Algorithms in Discourse Relation Parsing</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span> and Giuseppe Riccardi</p><p class="venue"><cite>International Conference on Parsing Technologies (IWPT)</cite>, pp. 36-44, Nara, Japan, November 2013. ACL</p></li><li><p class="title"><a href="papers/2013_WCPR_Alam_etal.pdf">Personality Traits Recognition on Social Network-Facebook</a></p><p class="authors">Firoj Alam, <span class="me">Evgeny A. Stepanov</span>, and Giuseppe Riccardi</p><p class="venue"><cite>Workshop on Computational Personality Recognition - Shared Task (WCPR) (ACMMM'13 Workshop)</cite>, Cambridge, MA, USA, July 2013. AAAI</p></li></ol></section>
+<section class="year" id="y2011"><h3>2011</h3><ol><li><p class="title"><a href="papers/2011_ICDM-SENTIRE_Stepanov_Riccardi.pdf">Detecting General Opinions from Customer Surveys</a></p><p class="authors"><span class="me">Evgeny A. Stepanov</span> and Giuseppe Riccardi</p><p class="venue"><cite>IEEE ICDM Workshop on Sentiment Elicitation from Natural Text for Information Retrieval and Extraction (SENTIRE)</cite>, pp. 115-122, Vancouver, BC, December 2011. IEEE</p></li></ol></section>
+<section class="year" id="y2010"><h3>2010</h3><ol><li><p class="title"><a href="papers/2010_IS_Ivanov_etal.pdf">Acoustic Correlates of Meaning Structure in Conversational Speech</a></p><p class="authors">Alexei V. Ivanov, Giuseppe Riccardi, Sucheta Ghosh, Sara Tonelli, and <span class="me">Evgeny A. Stepanov</span></p><p class="venue"><cite>Annual Conference of the International Speech Communication Association (INTERSPEECH)</cite>, pp. 1129-1132, Makuhari, Chiba, Japan, September 2010. ISCA</p></li><li><p class="title"><a href="papers/2010_ICASSP_Dinarelli_etal.pdf">The LUNA Spoken Dialogue System: Beyond Utterance Classification</a></p><p class="authors">Marco Dinarelli, <span class="me">Evgeny A. Stepanov</span>, Sebastian Varges, and Giuseppe Riccardi</p><p class="venue"><cite>IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)</cite>, pp. 5366-5369, Dallas, TX, USA, March 2010. IEEE</p></li></ol></section>
+<section class="year" id="y2009"><h3>2009</h3><ol><li><p class="title"><a href="papers/2009_EVALITA_Mehdad_etal.pdf">Italian Named Entity Recognizer Participation in NER Task @Evalita 09</a> <span class="award">Ranked 3rd</span></p><p class="authors">Yashar Mehdad, Vitalie Scurtu, and <span class="me">Evgeny A. Stepanov</span></p><p class="venue"><cite>Evaluation of NLP and Speech Tools for Italian (EVALITA)</cite>, Reggio Emilia, Italy, December 2009. AILC</p></li><li><p class="title"><a href="papers/2009_EVALITA_Rigo_etal.pdf">The 2009 UNITN EVALITA Italian Spoken Dialogue System</a></p><p class="authors">Stefan Rigo, <span class="me">Evgeny A. Stepanov</span>, Pierluigi Roberti, Silvia Quarteroni, and Giuseppe Riccardi</p><p class="venue"><cite>Evaluation of NLP and Speech Tools for Italian (EVALITA)</cite>, Reggio Emilia, Italy, December 2009. AILC</p></li></ol></section>
+</section>
+<section id="patents">
+  <h2>US Patents</h2>
+  <ul><li><p class="title"><a href="https://patents.google.com/patent/US11972467B2">Question-answer expansion</a></p><p class="authors">Giuseppe Di Fabbrizio, Phil C. Frank, <span class=me>Evgeny A. Stepanov</span>, Giuliano Tortoreto, and Giovanni De Toni</p><p class="venue">US Patent 11,972,467, granted April 30, 2024</p></li><li><p class="title"><a href="https://patents.google.com/patent/US11461420B2">Referring expression generation</a></p><p class="authors">Giuseppe Di Fabbrizio, <span class=me>Evgeny A. Stepanov</span>, Shardul Naithani, Purvank D. Patel, and Phil C. Frank</p><p class="venue">US Patent 11,461,420, granted October 4, 2022</p></li><li><p class="title"><a href="https://patents.google.com/patent/US11176942B2">Multi-modal conversational agent platform</a></p><p class="authors">Giuseppe Di Fabbrizio, <span class=me>Evgeny A. Stepanov</span>, Giuliano Tortoreto, Mehool Patel, and Phil C. Frank</p><p class="venue">US Patent 11,176,942, granted November 16, 2021</p></li><li><p class="title"><a href="https://patents.google.com/patent/US10839033B1">Referring expression generation</a></p><p class="authors">Giuseppe Di Fabbrizio, <span class=me>Evgeny A. Stepanov</span>, Shardul Naithani, Purvank D. Patel, and Phil C. Frank</p><p class="venue">US Patent 10,839,033, granted November 17, 2020</p></li></ul>
+</section>
+<section id="software">
+  <h2>Software and Datasets</h2>
+  <ul><li><p class="title"><a href="https://pypi.org/project/econll/">econll</a></p><p class="authors">Extended CoNLL Utilities for Shallow Parsing</p><p class="venue">Python package on PyPI · <a href="https://github.com/esrel/econll">Source on GitHub</a></p></li><li><p class="title"><a href="https://pypi.org/project/efusor/">efusor</a></p><p class="authors">Extended Decision Fusion</p><p class="venue">Python package on PyPI · <a href="https://github.com/esrel/efusor">Source on GitHub</a></p></li><li><p class="title"><a href="https://github.com/esrel/NL2SparQL4NLU">NL2SparQL4NLU</a></p><p class="authors">Natural Language Understanding dataset derived from NL2SparQL</p><p class="venue">Dataset on GitHub</p></li><li><p class="title"><a href="https://github.com/esrel/LUNA.Discourse">LUNA.Discourse</a></p><p class="authors">LUNA Corpus Discourse Data Set</p><p class="venue">Dataset on GitHub</p></li></ul>
+</section>
+<section id="teaching">
+  <h2>Teaching and Supervision</h2>
+  <p>Lab teaching assistant to Prof. Giuseppe Riccardi, University of Trento. Course topics ranged from finite-state methods and statistical and neural language processing to parsing, semantics and conversational agents.</p>
+  <ul><li><p class="title">Natural Language Understanding<span class="when">2020–2022</span></p><p class="authors">Master in Artificial Intelligence Systems</p><p class="venue"><a href="https://github.com/esrel/UNITN.NLU.Lab">Lab material</a></p></li><li><p class="title">Language Understanding Systems<span class="when">2013–2021</span></p><p class="authors">Master in Computer Science</p><p class="venue"><a href="https://github.com/esrel/UNITN.LUS.Lab">Lab material</a></p></li><li><p class="title">Spoken Dialog Systems<span class="when">2009–2011</span></p><p class="authors">Professional Master in Human Language Technology and Interfaces</p></li></ul>
+  <h3>Supervision and mentoring</h3>
+  <ul class="plain">
+<li>Co-supervised five master's theses with Prof. Giuseppe Riccardi (2016–2018):
 <ul>
-  <li>Natural Language Understanding</li>
-  <li>Machine Learning</li>
-  <li>Artificial Intelligence</li>
-  <!--
-  <li>Discourse Parsing</li>
-  <li>Spoken Dialog Systems</li>
-  <li>Summarization</li>
-  <li>Sentiment Analysis, Opinion Mining</li>
-  <li>Statistical Machine Translation</li>
-  <li>Machine Learning</li>
-  -->
+<li><em>Aspect Graphs for Conversation Summarization</em> (Cognitive Science, 2017)</li>
+<li><em>End-to-End Neural Dialogue Model for Automatic Response Generation</em> (2017/18)</li>
+<li><em>Automatic Prediction of Subjective User Ratings in Open-Domain Conversations</em> (2016/17)</li>
+<li><em>Towards Computer-Assisted On-line Therapy and Counseling</em> (2016/17)</li>
+<li><em>An SLU Pipeline for an Open-Domain, Non-Task-Based Dialogue System</em> (2016/17)</li>
 </ul>
-
-<hr>
-<h3>Involved Research Projects</h3>
-<table>
-  <tr>
-    <td><a href="http://sisl.disi.unitn.it/luna/" target="_blank">LUNA</a></td>
-    <td>Spoken Language Understanding In Multilingual Communication Systems</td>
-    <td>EU FP6-IST</td>
-    <td>2006-2009</td>
-  </tr>
-  <tr>
-    <td><a href="http://sisl.disi.unitn.it/portdial/" target="_blank">PortDial</a></td>
-    <!--<td><a href="http://www.portdial.eu" target="_blank">PortDial</a></td>-->
-    <td>Language Resources for Portable Multilingual Spoken Dialogue Systems</td>
-    <td>EU FP7-ICT</td>
-    <td>2012-2014</td>
-  </tr>
-  <tr>
-    <td><a href="http://www.sensei-conversation.eu/" target="_blank">SENSEI</a></td>
-    <td>Making Sense of Human-Human Conversation Data</td>
-    <td>EU FP7-ICT</td>
-    <td>2013-2016</td>
-  </tr>
-</table>
-
-<hr>
-<h3>Publications</h3>
-<b>
-<a href="#2019">[2019]</a>&nbsp;
-<a href="#2018">[2018]</a>&nbsp;
-<a href="#2017">[2017]</a>&nbsp;
-<a href="#2016">[2016]</a>&nbsp;
-<a href="#OLD">[...]</a>&nbsp;
-</b>
-
-<br>
-
-<h4 id="2019">2019</h4>
-<ul>
-<li>
-Shammur Absar Chowdhury, <b>Evgeny A. Stepanov</b>, Morena Danieli, Giuseppe Riccardi.
-<a href="https://doi.org/10.1016/j.csl.2018.12.001" target="_blank">
-Automatic Classification of Speech Overlaps: Feature Representation and Algorithms.
-</a>
-<em>Computer Speech &amp; Language</em>,
- 55, pp. 145-167. 2019. ScienceDirect.
-<br>
 </li>
+<li>Supervised three interns at VUI (2020–2021) and mentored three at the University of Trento (2013–2015).</li>
+<li>Advised the University of Trento team (Roving Mind) in the Amazon Alexa Prize 2017.</li>
+<li>Advised PhD students on topics in signal, speech and language processing, including research methodology and evaluation, with joint publications.</li>
+<li>As a PhD student, assisted with three master's internships (2009–2011).</li>
 </ul>
-
-
-<h4 id="2018">2018</h4>
-<ul>
-<li>
-<b>Evgeny A. Stepanov</b>, Shammur Absar Chowdhury, Ali Orkan Bayer, Arindam Ghosh, Ioannis Klasinas, Marcos Calvo, Emilio Sanchis, Giuseppe Riccardi.
-<a href="https://link.springer.com/article/10.1007/s10579-017-9396-5" target="_blank">
-Cross-Language Transfer of Semantic Annotation via Targeted Crowdsourcing: Task Design and Evaluation.
-</a>
-<em>Language Resources and Evaluation</em>,
-52 (1), pp. 341-364. 2018. Springer.
-<br>
-DOI 10.1007/s10579-017-9396-5
-</li>
-<li>
-Juan Manuel Mayor Torres, Tessa Clarkson, <b>Evgeny A. Stepanov</b>, Christian C. Luhmann, Matthew D. Lerner, Giuseppe Riccardi.
-<a href="papers/2018_EMBC_Torres_etal.pdf" target="_blank">
-Enhanced Error Decoding from Error-Related Potentials using Convolutional Neural Networks.
-</a>
-<em>40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)</em>,
-Honolulu, HI, USA, July 2018. IEEE.
-</li>
-<li>
-Stefano Mezza, Alessandra Cervone, Giuliano Tortoreto, <b>Evgeny A. Stepanov</b>, Giuseppe Riccardi.
-<a href="papers/2018_COLING_Mezza_etal.pdf" target="_blank">
-ISO-Standard Domain-Independent Dialogue Act Tagging for Conversational Agents.
-</a>
-<em>The 27th International Conference on Computational Linguistics (COLING)</em>,
-pp. 3539-3551, Santa Fe, New-Mexico, USA, August 2018. ACL.
-</li>
-<li>
-Alessandra Cervone, <b>Evgeny A. Stepanov</b>, Giuseppe Riccardi.
-<a href="papers/2018_IS_Cervone_etal.pdf" target="_blank">
-Coherence Models for Dialogue.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 1011-1015, Hyderabad, India, September 2018. ISCA.
-</li>
-<li>
-Arindam Ghosh, <b>Evgeny A. Stepanov</b>, Juan Manuel Mayor Torres, Morena Danieli, Giuseppe Riccardi.
-<a href="papers/2018_HealthCom_Ghosh_etal.pdf" target="_blank">
-HEAL: A Health Analytics Intelligent Agent Platform for the Acquisition and Analysis of Physiological Signals.
-</a>
-<em>IEEE 20th International Conference on e-Health Networking, Applications and Services (Healthcom)</em>,
-Ostrava, Czech Republic, September 2018. IEEE.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b>, Stephane Lathuiliere, Shammur Absar Chowdhury, Arindam Ghosh, Radu-Laurentiu Vieriu, Nicu Sebe, Giuseppe Riccardi.
-<a href="papers/2018_HealthCom_Stepanov_etal.pdf" target="_blank">
-Depression Severity Estimation from Multiple Modalities.
-</a>
-<em>IEEE 20th International Conference on e-Health Networking, Applications and Services (Healthcom)</em>,
-Ostrava, Czech Republic, September 2018. IEEE.
-[<b style="color:red">Excellent Paper Award</b>]
-</li>
-<li>
-Jacopo Gobbi, <b>Evgeny A. Stepanov</b>, Giuseppe Riccardi.
-<a href="papers/2018_CLiC-it_Gobbi_etal.pdf" target="_blank">
-Concept Tagging for Natural Language Understanding: Two Decadelong Algorithm Development.
-</a>
-<em>Fifth Italian Conference on Computational Linguistics (CLiC-it)</em>,
-Turin, Italy, December 2018. AILC.
-</li>
-<li>
-Alessandra Cervone, Enrico Gambi, Giuliano Tortoreto, <b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="papers/2018_CLiC-it_Cervone_etal.pdf" target="_blank">
-Automatically Predicting User Ratings for Conversational Systems.
-</a>
-<em>Fifth Italian Conference on Computational Linguistics (CLiC-it)</em>,
-Turin, Italy, December 2018. AILC.
-</li>
-</ul>
-
-<h4 id="2017">2017</h4>
-<ul>
-<li>
-Alessandra Cervone, <b>Evgeny A. Stepanov</b>, Fabio Celli, and Giuseppe Riccardi.
-<a href="papers/2017_CLiC-it_Cervone_etal.pdf" target="_blank">Irony Detection: from the Twittersphere to the News Space.</a>
-<em>Italian Conference on Computational Linguistics (CLiC-it)</em>,
-pp. 89-94, Rome, Italy, December 2017. AILC.
-</li>
-<li>
-Arindam Ghosh, <b>Evgeny A. Stepanov</b>, Morena Danieli, and Giuseppe Riccardi.
-<a href="papers/2017_CogInfoCom_Ghosh_etal.pdf" target="_blank">
-Are You Stressed? Detecting High Stress from User Diaries.
-</a>
-<em>8th International Conference on Cognitive Infocommunications (CogInfoCom)</em>,
-pp. 265-270, Debrecen, Hungary, September 2017. IEEE.
-</li>
-<li>
-Shammur Absar Chowdhury, <b>Evgeny A. Stepanov</b>, Morena Danieli, and Giuseppe Riccardi.
-<a href="papers/2017_SCNLP_Chowdhury_etal.pdf" target="_blank">
-Functions of Silences towards Information Flow in Spoken Conversation.
-</a>
-<em>Workshop on Speech-Centric Natural Language Processing (EMNLP'17 Workshop)</em>,
-pp. 1-9, Copenhagen, Denmark, September 2017. ACL.
-</li>
-<li>
-Karan Singla, <b>Evgeny A. Stepanov</b>, Ali Orkan Bayer, Giuseppe Carenini, and Giuseppe Riccardi.
-<a href="papers/2017_NewSum_Singla_etal.pdf" target="_blank">
-Automatic Community Creation for Abstractive Spoken Conversations Summarization.
-</a>
-<em>Workshop on New Frontiers in Summarization (EMNLP'17 Workshop)</em>,
-pp. 43-47, Copenhagen, Denmark, September 2017. ACL.
-</li>
-<li>
-Juan Manuel Mayor Torres and <b>Evgeny A. Stepanov</b>.
-<a href="papers/2017_ACER_Torres_Stepanov.pdf" target="_blank">
-Enhanced Face/Audio Emotion Recognition: Video and Instance Level Classification using ConvNets and Restricted Boltzmann Machines.
-</a>
-<em>1st International Workshop on Affective Computing and Emotion Recognition (ACER) (IEEE/WIC/ACM WI'17 Workshop)</em>,
-pp. 939-946, Leipzig, Germany, August 2017. ACM.
-</li>
-<li>
-Ali Orkan Bayer, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="papers/2017_IS_Bayer_etal.pdf" target="_blank">
-Towards End-to-End Spoken Dialogue Systems with Turn Embeddings.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 2516-2520, Stockholm, Sweden, August 2017. ISCA.
-</li>
-<li>
-Giuliano Tortoreto, Arindam Ghosh, <b>Evgeny A. Stepanov</b>, Morena Danieli, and Giuseppe Riccardi.
-&ldquo;Affective Behaviour Analysis of User Interactions in Support Web Group.&rdquo;
-<em>European Congress of Psychology</em>,
-Amsterdam, Netherlands, July 2017.
-[<a href="posters/2017_ECP_Tortoreto_etal_poster.pdf" target="_blank">poster</a>]
-</li>
-</ul>
-
-<h4 id="2016">2016</h4>
-<ul>
-<li>
-Firoj Alam, Fabio Celli, <b>Evgeny A. Stepanov</b>, Arindam Ghosh, and Giuseppe Riccardi.
-<a href="papers/2016_PEOPLES_Alam_etal.pdf" target="_blank">
-The social mood of news: Self-reported annotations to design automatic mood detection systems.
-</a>
-<em>Computational Modeling of Peoples's Opinions, Personality, and Emotions in Social Media (PEOPLES) (COLING'16 Workshop)</em>,
-pp. 143-152, Osaka, Japan, December 2016. ACL.
-</li>
-<li>
-Fabio Celli, <b>Evgeny A. Stepanov</b>, Massimo Poesio, and Giuseppe Riccardi.
-<a href="papers/2016_PEOPLES_Celli_etal.pdf" target="_blank">
-Predicting Brexit: Classifying agreement is better than sentiment and pollsters.
-</a>
-<em>Computational Modeling of Peoples's Opinions, Personality, and Emotions in Social Media (PEOPLES) (COLING'16 Workshop)</em>,
-pp. 110-118, Osaka, Japan, December 2016. ACL.
-</li>
-<li>
-Shammur Absar Chowdhury, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="2016_IS_Chowdhury_etal.pdf" target="_blank">
-Predicting user satisfaction from turn-taking in spoken conversations.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 2910-2914, San Francisco, CA, USA, September 2016. ISCA.
-</li>
-<li>
-Juan Manuel Mayor Torres, Arindam Ghosh, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="2016_EUSIPCO_Torres_etal.pdf" target="_blank">
-HEAL-T: An efficient PPG-based heart-rate and IBI estimation method during physical exercise.
-</a>
-<em>European Signal Processing Conference (EUSIPCO)</em>,
-pp. 1438-1442, Budapest, Hungary, August - September 2016. IEEE.
-</li>
-<li>
-Niko Schenk, Christian Chiarcos, Kathrin Donandt, Samuel Ronnqvist, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="2016_CoNLL-ST_Schenk_etal.pdf" target="_blank">
-Do we really need all those rich linguistic features? A neural network-based approach to implicit sense labeling.
-</a>
-<em>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</em>,
-pp. 41-49, Berlin, Germany, August 2016. ACL.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="2016_CoNLL-ST_Stepanov_Riccardi.pdf" target="_blank">
-UniTN end-to-end discourse parser for CoNLL 2016 Shared Task.
-</a>
-<em>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</em>,
-pp. 85-91, Berlin, Germany, August 2016. ACL.
-[<b style="color:red">ranked 3rd</b>]
-</li>
-<li>
-Fabio Celli, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="2016_NLPmJ_Celli_etal.pdf" target="_blank">
-Tell me who you are, I’ll tell whether you agree or disagree: Prediction of agreement/disagreement in news blogs.
-</a>
-<em>Natural Language Processing meets Journalism (IJCAI'16 Workshop)</em>,
-pp. 12-15, New York, USA, July 2016.
-</li>
-<li>
-Morena Danieli, Balamurali A R, <b>Evgeny A. Stepanov</b>, Benoit Favre, Frederic Bechet, and Giuseppe Riccardi.
-<a href="papers/2016_LREC_Danieli_etal.pdf" target="_blank">
-Summarizing behaviours: An experiment on the annotation of call-centre conversations.
-</a>
-<em>Language Resources and Evaluation Conference (LREC)</em>,
-pp. 4430-4433, Portoroz, Slovenia, May 2016. ELRA.
-</li>
-<li>
-Shammur Absar Chowdhury, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="papers/2016_LREC_Chowdhury_etal.pdf" target="_blank">
-Transfer of corpus-specific dialogue act annotation to ISO standard: Is it worth it?
-</a>
-<em>Language Resources and Evaluation Conference (LREC)</em>,
-pp. 132-135, Portoroz, Slovenia, May 2016. ELRA.
-</li>
-<li>
-Juan Manuel Mayor Torres, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-&ldquo;EEG Semantic Decoding using Deep Neural Networks.&rdquo;
-<em>Rovereto Workshop on Concepts, Actions, and Objects (CAOS)</em>,
-Rovereto, Italy, May 2016.
-[<a href="posters/2016_CAOS_Torres_etal_poster.pdf" target="_blank">poster</a>]
-</li>
-<li>
-Giuseppe Riccardi, <b>Evgeny A. Stepanov</b>, and Shammur Absar Chowdhury.
-<a href="papers/2016_ICASSP_Riccardi_etal.pdf" target="_blank">
-Discourse connective detection in spoken conversations.
-</a>
-<em>IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)</em>,
-pp. 6095-6099, Shanghai, China, March 2016. IEEE.
-</li>
-</ul>
-
-<h4 id="OLD">Earlier</h4>
-<ul>
-<li>
-<b>Evgeny A. Stepanov</b>, Benoit Favre, Firoj Alam, Shammur Absar Chowdhury, Karan Singla, Jeremy Trione, Frederic Bechet, and Giuseppe Riccardi.
-<a href="papers/2015_ASRU-Demo_Stepanov_etal.pdf" target="_blank">
-Automatic summarization of call-center conversations.
-</a>
-<em>IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU) - Demo Papers</em>,
-Scottsdale, Arizona, USA, December 2015. IEEE.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="papers/2015_CLiC-it_Stepanov_Riccardi.pdf" target="_blank">
-Sentiment polarity classification with low-level discourse-based features.
-</a>
-<em>Italian Conference on Computational Linguistics (CLiC-it)</em>,
-pp. 269-273, Trento, Italy, December 2015. AILC.
-</li>
-<li>
-Shammur Absar Chowdhury, Marcos Calvo, Arindam Ghosh, <b>Evgeny A. Stepanov</b>, Ali Orkan Bayer, Giuseppe Riccardi, Fernando Garcia, and Emilio Sanchis.
-<a href="papers/2015_IS_Chowdhury_etal.pdf" target="_blank">
-Selection and aggregation techniques for crowdsourced semantic annotation task.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 2779-2783, Dresden, Germany, September 2015. ISCA.
-</li>
-<li>
-Benoit Favre, <b>Evgeny A. Stepanov</b>, Jeremy Trione, Frederic Bechet, and Giuseppe Riccardi.
-<a href="papers/2015_SIGDIAL_Favre_etal.pdf" target="_blank">
-Call centre conversation summarization: A pilot task at MultiLing 2015.
-</a>
-<em>Annual SIGdial Meeting on Discourse and Dialogue (SIGDIAL)</em>,
-pp. 232-236, Prague, Czech Republic, September 2015. ACL.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b>, Giuseppe Riccardi, and Ali Orkan Bayer.
-<a href="papers/2015_CoNLL-ST_Stepanov_etal.pdf" target="_blank">
-The UniTN discourse parser in CoNLL 2015 Shared Task: Token-level sequence labeling with argument-specific models.
-</a>
-<em>The SIGNLL Conference on Computational Natural Language Learning (CoNLL) - Shared Task</em>,
-pp. 25-31, Beijing, China, July 2015. ACL.
-[<b style="color:red">ranked 2nd</b>]
-</li>
-<li>
-Shammur Absar Chowdhury, Arindam Ghosh, <b>Evgeny A. Stepanov</b>, Ali Orkan Bayer, Giuseppe Riccardi, and Ioannis Klasinas.
-<a href="papers/2014_IS_Chowdhury_etal.pdf" target="_blank">
-Cross-language transfer of semantic annotation via targeted crowdsourcing.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 2108-2112, Singapore, September 2014. ISCA.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b>, Giuseppe Riccardi, and Ali Orkan Bayer.
-<a href="papers/2014_LREC_Stepanov_etal.pdf" target="_blank">
-The development of the multilingual LUNA corpus for spoken language system porting.
-</a>
-<em>Language Resources and Evaluation Conference (LREC)</em>,
-pp. 2675-2678, Reykjavik, Iceland, May 2014. ELRA.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="papers/2014_EACL-Louhi_Stepanov_Riccardi.pdf" target="_blank">
-Towards cross-domain PDTB-style discourse parsing.
-</a>
-<em>International Workshop on Health Text Mining and Information Analysis (Louhi) (EACL'14 Workshop)</em>,
-pp. 30-37, Gothenburg, Sweden, April 2014. ACL.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b>, Ilya Kashkarev, Ali Orkan Bayer, Giuseppe Riccardi, and Arindam Ghosh.
-<a href="papers/2013_ASRU_Stepanov_etal.pdf" target="_blank">
-Language style and domain adaptation for cross-language SLU porting.
-</a>
-<em>IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)</em>,
-pp. 144-149, Olomouc, Czech Republic, December 2013. IEEE.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="papers/2013_IWPT_Stepanov_Riccardi.pdf" target="_blank">
-Comparative evaluation of argument extraction algorithms in discourse relation parsing.
-</a>
-<em>International Conference on Parsing Technologies (IWPT)</em>,
-pp. 36-44, Nara, Japan, November 2013. ACL.
-</li>
-<li>
-Firoj Alam, <b>Evgeny A. Stepanov</b>, and Giuseppe Riccardi.
-<a href="papers/2013_WCPR_Alam_etal.pdf" target="_blank">
-Personality traits recognition on social network-Facebook.
-</a>
-<em>Workshop on Computational Personality Recognition - Shared Task (WCPR) (ACMMM'13 Workshop)</em>,
-Cambridge, MA, USA, July 2013. AAAI.
-</li>
-<li>
-<b>Evgeny A. Stepanov</b> and Giuseppe Riccardi.
-<a href="papers/2011_ICDM-SENTIRE_Stepanov_Riccardi.pdf" target="_blank">
-Detecting general opinions from customer surveys.
-</a>
-<em>IEEE ICDM Workshop on Sentiment Elicitation from Natural Text for Information Retrieval and Extraction (SENTIRE)</em>,
-pp. 115-122, Vancouver, BC, December 2011. IEEE.
-</li>
-<li>
-Alexei V. Ivanov, Giuseppe Riccardi, Sucheta Ghosh, Sara Tonelli, and <b>Evgeny A. Stepanov</b>.
-<a href="papers/2010_IS_Ivanov_etal.pdf" target="_blank">
-Acoustic correlates of meaning structure in conversational speech.
-</a>
-<em>Annual Conference of the International Speech Communication Association (INTERSPEECH)</em>,
-pp. 1129-1132, Makuhari, Chiba, Japan, September 2010. ISCA.
-</li>
-<li>
-Marco Dinarelli, <b>Evgeny A. Stepanov</b>, Sebastian Varges, and Giuseppe Riccardi.
-<a href="papers/2010_ICASSP_Dinarelli_etal.pdf" target="_blank">
-The LUNA spoken dialogue system: Beyond utterance classification.
-</a>
-<em>IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)</em>,
-pp. 5366-5369, Dallas, TX, USA, March 2010. IEEE.
-</li>
-<li>
-Yashar Mehdad, Vitalie Scurtu, and <b>Evgeny A. Stepanov</b>.
-<a href="papers/2009_EVALITA_Rigo_etal.pdf" target="_blank">
-Italian named entity recognizer participation in NER task @Evalita 09.
-</a>
-<em>Evaluation of NLP and Speech Tools for Italian (EVALITA)</em>,
-Reggio Emilia, Italy, December 2009. AILC.
-[<b style="color:red">ranked 3rd</b>]
-</li>
-<li>
-Stefan Rigo, <b>Evgeny A. Stepanov</b>, Pierluigi Roberti, Silvia Quarteroni, and Giuseppe Riccardi.
-<a href="papers/2009_EVALITA_Mehdad_etal.pdf" target="_blank">
-The 2009 UNITN EVALITA Italian spoken dialogue system.
-</a>
-<em>Evaluation of NLP and Speech Tools for Italian (EVALITA)</em>,
-Reggio Emilia, Italy, December 2009. AILC.
-</li>
-</ul>
-
+</section>
+<section id="service">
+  <h2>Service</h2>
+  <h3>Journal reviewing</h3>
+  <p>IEEE/ACM Transactions on Audio, Speech, and Language Processing; IEEE Transactions on Affective Computing; Computer Speech &amp; Language; Language Resources and Evaluation; Journal of Artificial Intelligence Research; Neural Networks; Cognitive Systems Research.</p>
+  <h3>Conference and workshop reviewing (2014–2026)</h3>
+  <ul class="plain">
+<li><strong>Language and NLP</strong>: ACL, EMNLP, NAACL, EACL, COLING, LREC, CoNLL, *SEM, including ACL and EMNLP industry tracks</li>
+<li><strong>Speech</strong>: INTERSPEECH (2015–2026), ICASSP, ASRU, SLT</li>
+  </ul>
+  <h3>Organization</h3>
+  <p>Co-organized the call center conversation summarization task at MultiLing 2015.</p>
+</section>
+</main>
+<footer class="wrap">Last updated December 2026</footer>
+<script>
+const q=document.getElementById('q');q.hidden=false;
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+q.addEventListener('input',()=>{
+  const words=fold(q.value).split(/\s+/).filter(Boolean);
+  let shown=0;
+  document.querySelectorAll('.year').forEach(sec=>{
+    let n=0;
+    sec.querySelectorAll('li').forEach(li=>{
+      const text=fold(li.textContent+' '+sec.id.slice(1));
+      li.hidden=!words.every(w=>text.includes(w));
+      if(!li.hidden)n++;
+    });
+    sec.hidden=!n;shown+=n;
+  });
+  document.getElementById('none').hidden=shown>0;
+});
+</script>
 </body>
 </html>
